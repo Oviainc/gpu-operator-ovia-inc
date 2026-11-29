@@ -1,3 +1,26 @@
+> **Ovia Inc fork reference:** This repository is a fork of [NVIDIA/gpu-operator](https://github.com/NVIDIA/gpu-operator), kept by Ovia Inc Studio Lab. Upstream credit: NVIDIA GPU Operator is an NVIDIA project, released under the Apache License 2.0, preserved in this fork. Ovia modifications at the fork point: this reference note and the Ovia section below only; the code stands unchanged from the fork point until a later commit says otherwise.
+
+# NVIDIA GPU Operator, on the OVIA shelf
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+The GPU Operator sits on the OVIA inference shelf as the provisioning hand of the GPU stack: it uses the Kubernetes operator pattern to automate every NVIDIA software component a GPU node needs, drivers, device plugin, container runtime, node labelling and DCGM based monitoring, so GPU nodes get managed like CPU nodes and clusters scale without hand-built node images. On the shelf it is the bridge between the hardware layer and the serving layer: it prepares the ground DCGM watches and KServe schedules on.
+
+## Story
+
+The fork enters the collection because the stack reads incomplete without the piece that puts GPUs into the cluster in the first place. Hand-configuring drivers and runtimes per node is exactly the error-prone work an operator exists to remove, and the operator pattern itself, a controller that keeps a declared state true, is core vocabulary for managed operations. Forked the same night as the layers it connects, it gives the shelf the full path from bare node to served model.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. Le GPU Operator figure sur l'étagère d'inférence d'OVIA comme la main qui provisionne la pile GPU : il automatise, par le motif opérateur de Kubernetes, chaque composant logiciel NVIDIA dont un nœud GPU a besoin, pilotes, plugin de périphérique, environnement de conteneurs et surveillance fondée sur DCGM.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio. GPU Operator está en el estante de inferencia de OVIA como la mano que aprovisiona la pila GPU: automatiza, con el patrón operador de Kubernetes, cada componente de software de NVIDIA que un nodo GPU necesita, controladores, complemento de dispositivo, entorno de contenedores y supervisión basada en DCGM.
+
+
 [![license](https://img.shields.io/github/license/NVIDIA/gpu-operator?style=flat-square)](https://raw.githubusercontent.com/NVIDIA/gpu-operator/master/LICENSE)
 [![pipeline status](https://github.com/NVIDIA/gpu-operator/actions/workflows/ci.yaml/badge.svg)](https://github.com/NVIDIA/gpu-operator/actions/workflows/ci.yaml)
 [![coverage report](https://coveralls.io/repos/github/NVIDIA/gpu-operator/badge.svg?branch=main)](https://coveralls.io/github/NVIDIA/gpu-operator?branch=main)
