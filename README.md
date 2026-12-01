@@ -1,3 +1,5 @@
+![Ovia Inc — NVIDIA GPU Operator platform image, from the upstream README in this repository](https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/egx/nvidia-egx-platform-gold-image-full-2c50-d@2x.jpg)
+
 > **Ovia Inc fork reference:** This repository is a fork of [NVIDIA/gpu-operator](https://github.com/NVIDIA/gpu-operator), kept by Ovia Inc Studio Lab. Upstream credit: NVIDIA GPU Operator is an NVIDIA project, released under the Apache License 2.0, preserved in this fork. Ovia modifications at the fork point: this reference note and the Ovia section below only; the code stands unchanged from the fork point until a later commit says otherwise.
 
 # NVIDIA GPU Operator, on the OVIA shelf
