@@ -6,7 +6,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 The GPU Operator sits on the OVIA inference shelf as the provisioning hand of the GPU stack: it uses the Kubernetes operator pattern to automate every NVIDIA software component a GPU node needs, drivers, device plugin, container runtime, node labelling and DCGM based monitoring, so GPU nodes get managed like CPU nodes and clusters scale without hand-built node images. On the shelf it is the bridge between the hardware layer and the serving layer: it prepares the ground DCGM watches and KServe schedules on.
 
